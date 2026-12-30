@@ -1,0 +1,10 @@
+{
+	"node": "@mailthentic/n8n-nodes-mailthentic.mailthentic",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Sales"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://github.com/mailthentic/n8n-nodes-mailthentic#credentials" }],
+		"primaryDocumentation": [{ "url": "https://github.com/mailthentic/n8n-nodes-mailthentic#readme" }]
+	}
+}

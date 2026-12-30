@@ -1,0 +1,61 @@
+{
+  "name": "@mailthentic/n8n-nodes-mailthentic",
+  "version": "0.1.0",
+  "description": "n8n nodes for Mailthentic: verify email addresses and lists, and start workflows when a list is finished",
+  "license": "MIT",
+  "homepage": "https://mailthentic.com/",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "mailthentic",
+    "email verification",
+    "email verifier",
+    "email validation",
+    "bulk email verification"
+  ],
+  "author": {
+    "name": "Mailthentic",
+    "email": "support@mailthentic.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mailthentic/n8n-nodes-mailthentic.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/MailthenticApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Mailthentic/Mailthentic.node.js",
+      "dist/nodes/Mailthentic/MailthenticTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.7.4",
+    "auto-changelog": "2.7.0",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
