@@ -8,6 +8,8 @@ Verify email addresses in your [n8n](https://n8n.io/) workflows with [Mailthenti
 
 Follow n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and enter `@mailthentic/n8n-nodes-mailthentic`.
 
+Since version 3.0, n8n blocks community nodes it has not verified unless you allow them. Until n8n has verified this node, set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` on your self-hosted n8n and restart it. n8n Cloud only offers verified community nodes.
+
 ## Credentials
 
 1. [Create a Mailthentic account](https://mailthentic.com/) and confirm your email address.
@@ -45,7 +47,7 @@ Starts a workflow when a list finishes or when a verification fails, including a
 **Clean a list and use the results**
 
 1. Workflow A: read a file, then **Mailthentic**: List > Verify with Source set to File.
-2. Workflow B: **Mailthentic Trigger** on List Finished, then **Mailthentic**: List > Get Results with Job ID set to `{{ $json.data.uuid }}`.
+2. Workflow B: **Mailthentic Trigger** on List Finished, then **Mailthentic**: List > Get Results with Job ID set to `{{ $json.data.uuid }}` and **Return All** turned on.
 
 To verify addresses from many items as one list, put an **Aggregate** node before List > Verify and use an expression that returns the array.
 
