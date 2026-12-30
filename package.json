@@ -1,5 +1,5 @@
 {
-  "name": "@mailthentic/n8n-nodes-mailthentic",
+  "name": "@mailthentic/n8n-nodes-email-verifier",
   "version": "0.1.0",
   "description": "n8n nodes for Mailthentic: verify email addresses and lists, and start workflows when a list is finished",
   "license": "MIT",

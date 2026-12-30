@@ -1,4 +1,4 @@
-# @mailthentic/n8n-nodes-mailthentic
+# @mailthentic/n8n-nodes-email-verifier
 
 Verify email addresses in your [n8n](https://n8n.io/) workflows with [Mailthentic](https://mailthentic.com/). Check a new lead before it reaches your CRM, clean a list before you send to it, or start a workflow when a list is finished.
 
@@ -6,7 +6,7 @@ Verify email addresses in your [n8n](https://n8n.io/) workflows with [Mailthenti
 
 ## Installation
 
-Follow n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and enter `@mailthentic/n8n-nodes-mailthentic`.
+Follow n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and enter `@mailthentic/n8n-nodes-email-verifier`.
 
 Since version 3.0, n8n blocks community nodes it has not verified unless you allow them. Until n8n has verified this node, set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` on your self-hosted n8n and restart it. n8n Cloud only offers verified community nodes.
 
