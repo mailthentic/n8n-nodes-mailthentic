@@ -6,9 +6,13 @@ Verify email addresses in your [n8n](https://n8n.io/) workflows with [Mailthenti
 
 ## Installation
 
-Follow n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and enter `@mailthentic/n8n-nodes-email-verifier`.
+n8n has verified this node, so you can install it on n8n Cloud and on self-hosted n8n:
 
-Since version 3.0, n8n blocks community nodes it has not verified unless you allow them. Until n8n has verified this node, set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` on your self-hosted n8n and restart it. n8n Cloud only offers verified community nodes.
+1. Open a workflow and select **+** to open the nodes panel.
+2. Search for **Mailthentic** and choose it under **More from the community**.
+3. Select **Install**. Only an instance owner or admin can do this.
+
+See n8n's [guide to verified community nodes](https://docs.n8n.io/integrations/community-nodes/installation/verified-install/) if the node does not appear. The package name is `@mailthentic/n8n-nodes-email-verifier`.
 
 ## Credentials
 
